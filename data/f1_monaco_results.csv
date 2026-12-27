@@ -1,0 +1,183 @@
+season,round,raceName,date,circuitId,driverId,driverCode,driverName,constructorId,constructorName,grid,position,positionText,points,laps,status,time,fastestLapRank,fastestLapTime
+2015,6,Monaco Grand Prix,2015-05-24,monaco,rosberg,ROS,Nico Rosberg,mercedes,Mercedes,2,1,1,25,78,Finished,1:49:18.420,2,1:18.599
+2015,6,Monaco Grand Prix,2015-05-24,monaco,vettel,VET,Sebastian Vettel,ferrari,Ferrari,3,2,2,18,78,Finished,+4.486,4,1:18.854
+2015,6,Monaco Grand Prix,2015-05-24,monaco,hamilton,HAM,Lewis Hamilton,mercedes,Mercedes,1,3,3,15,78,Finished,+6.053,3,1:18.676
+2015,6,Monaco Grand Prix,2015-05-24,monaco,kvyat,KVY,Daniil Kvyat,red_bull,Red Bull,5,4,4,12,78,Finished,+11.965,7,1:19.130
+2015,6,Monaco Grand Prix,2015-05-24,monaco,ricciardo,RIC,Daniel Ricciardo,red_bull,Red Bull,4,5,5,10,78,Finished,+13.608,1,1:18.063
+2015,6,Monaco Grand Prix,2015-05-24,monaco,raikkonen,RAI,Kimi Räikkönen,ferrari,Ferrari,6,6,6,8,78,Finished,+14.345,10,1:19.651
+2015,6,Monaco Grand Prix,2015-05-24,monaco,perez,PER,Sergio Pérez,force_india,Force India,7,7,7,6,78,Finished,+15.013,11,1:19.657
+2015,6,Monaco Grand Prix,2015-05-24,monaco,button,BUT,Jenson Button,mclaren,McLaren,10,8,8,4,78,Finished,+16.063,9,1:19.490
+2015,6,Monaco Grand Prix,2015-05-24,monaco,nasr,NAS,Felipe Nasr,sauber,Sauber,14,9,9,2,78,Finished,+23.626,15,1:20.017
+2015,6,Monaco Grand Prix,2015-05-24,monaco,sainz,SAI,Carlos Sainz,toro_rosso,Toro Rosso,0,10,10,1,78,Finished,+25.056,13,1:19.816
+2015,6,Monaco Grand Prix,2015-05-24,monaco,hulkenberg,HUL,Nico Hülkenberg,force_india,Force India,11,11,11,0,78,Finished,+26.232,14,1:19.921
+2015,6,Monaco Grand Prix,2015-05-24,monaco,grosjean,GRO,Romain Grosjean,lotus_f1,Lotus F1,15,12,12,0,78,Finished,+28.415,17,1:20.483
+2015,6,Monaco Grand Prix,2015-05-24,monaco,ericsson,ERI,Marcus Ericsson,sauber,Sauber,17,13,13,0,78,Finished,+31.159,8,1:19.285
+2015,6,Monaco Grand Prix,2015-05-24,monaco,bottas,BOT,Valtteri Bottas,williams,Williams,16,14,14,0,78,Finished,+45.789,6,1:18.944
+2015,6,Monaco Grand Prix,2015-05-24,monaco,massa,MAS,Felipe Massa,williams,Williams,12,15,15,0,77,+1 Lap,,12,1:19.764
+2015,6,Monaco Grand Prix,2015-05-24,monaco,merhi,MER,Roberto Merhi,manor,Manor Marussia,19,16,16,0,76,+2 Laps,,18,1:21.715
+2015,6,Monaco Grand Prix,2015-05-24,monaco,stevens,STE,Will Stevens,manor,Manor Marussia,18,17,17,0,76,+2 Laps,,20,1:22.693
+2015,6,Monaco Grand Prix,2015-05-24,monaco,max_verstappen,VER,Max Verstappen,toro_rosso,Toro Rosso,9,18,R,0,62,Accident,,5,1:18.873
+2015,6,Monaco Grand Prix,2015-05-24,monaco,alonso,ALO,Fernando Alonso,mclaren,McLaren,13,19,R,0,41,Gearbox,,16,1:20.459
+2015,6,Monaco Grand Prix,2015-05-24,monaco,maldonado,MAL,Pastor Maldonado,lotus_f1,Lotus F1,8,20,R,0,5,Brakes,,19,1:22.271
+2016,6,Monaco Grand Prix,2016-05-29,monaco,hamilton,HAM,Lewis Hamilton,mercedes,Mercedes,3,1,1,25,78,Finished,1:59:29.133,1,1:17.939
+2016,6,Monaco Grand Prix,2016-05-29,monaco,ricciardo,RIC,Daniel Ricciardo,red_bull,Red Bull,1,2,2,18,78,Finished,+7.252,3,1:18.294
+2016,6,Monaco Grand Prix,2016-05-29,monaco,perez,PER,Sergio Pérez,force_india,Force India,7,3,3,15,78,Finished,+13.825,4,1:18.446
+2016,6,Monaco Grand Prix,2016-05-29,monaco,vettel,VET,Sebastian Vettel,ferrari,Ferrari,4,4,4,12,78,Finished,+15.846,2,1:18.005
+2016,6,Monaco Grand Prix,2016-05-29,monaco,alonso,ALO,Fernando Alonso,mclaren,McLaren,9,5,5,10,78,Finished,+1:25.076,8,1:19.170
+2016,6,Monaco Grand Prix,2016-05-29,monaco,hulkenberg,HUL,Nico Hülkenberg,force_india,Force India,5,6,6,8,78,Finished,+1:32.999,11,1:19.232
+2016,6,Monaco Grand Prix,2016-05-29,monaco,rosberg,ROS,Nico Rosberg,mercedes,Mercedes,2,7,7,6,78,Finished,+1:33.290,6,1:18.763
+2016,6,Monaco Grand Prix,2016-05-29,monaco,sainz,SAI,Carlos Sainz,toro_rosso,Toro Rosso,6,8,8,4,77,+1 Lap,,5,1:18.519
+2016,6,Monaco Grand Prix,2016-05-29,monaco,button,BUT,Jenson Button,mclaren,McLaren,13,9,9,2,77,+1 Lap,,12,1:19.670
+2016,6,Monaco Grand Prix,2016-05-29,monaco,massa,MAS,Felipe Massa,williams,Williams,14,10,10,1,77,+1 Lap,,9,1:19.213
+2016,6,Monaco Grand Prix,2016-05-29,monaco,gutierrez,GUT,Esteban Gutiérrez,haas,Haas F1 Team,12,11,11,0,77,+1 Lap,,7,1:19.131
+2016,6,Monaco Grand Prix,2016-05-29,monaco,bottas,BOT,Valtteri Bottas,williams,Williams,10,12,12,0,77,+1 Lap,,10,1:19.223
+2016,6,Monaco Grand Prix,2016-05-29,monaco,grosjean,GRO,Romain Grosjean,haas,Haas F1 Team,15,13,13,0,76,+2 Laps,,14,1:20.219
+2016,6,Monaco Grand Prix,2016-05-29,monaco,wehrlein,WEH,Pascal Wehrlein,manor,Manor Marussia,20,14,14,0,76,+2 Laps,,15,1:20.372
+2016,6,Monaco Grand Prix,2016-05-29,monaco,haryanto,HAR,Rio Haryanto,manor,Manor Marussia,19,15,15,0,74,+4 Laps,,13,1:19.868
+2016,6,Monaco Grand Prix,2016-05-29,monaco,ericsson,ERI,Marcus Ericsson,sauber,Sauber,17,16,R,0,51,Collision,,16,1:21.342
+2016,6,Monaco Grand Prix,2016-05-29,monaco,nasr,NAS,Felipe Nasr,sauber,Sauber,0,17,R,0,48,Retired,,17,1:21.889
+2016,6,Monaco Grand Prix,2016-05-29,monaco,max_verstappen,VER,Max Verstappen,red_bull,Red Bull,0,18,R,0,34,Accident,,18,1:26.563
+2016,6,Monaco Grand Prix,2016-05-29,monaco,kevin_magnussen,MAG,Kevin Magnussen,renault,Renault,16,19,R,0,32,Retired,,19,1:29.802
+2016,6,Monaco Grand Prix,2016-05-29,monaco,kvyat,KVY,Daniil Kvyat,toro_rosso,Toro Rosso,8,20,R,0,18,Accident,,20,1:37.895
+2016,6,Monaco Grand Prix,2016-05-29,monaco,raikkonen,RAI,Kimi Räikkönen,ferrari,Ferrari,11,21,R,0,10,Accident,,21,1:47.149
+2016,6,Monaco Grand Prix,2016-05-29,monaco,jolyon_palmer,PAL,Jolyon Palmer,renault,Renault,18,22,R,0,7,Accident,,22,1:58.474
+2017,6,Monaco Grand Prix,2017-05-28,monaco,vettel,VET,Sebastian Vettel,ferrari,Ferrari,2,1,1,25,78,Finished,1:44:44.340,2,1:15.238
+2017,6,Monaco Grand Prix,2017-05-28,monaco,raikkonen,RAI,Kimi Räikkönen,ferrari,Ferrari,1,2,2,18,78,Finished,+3.145,3,1:15.527
+2017,6,Monaco Grand Prix,2017-05-28,monaco,ricciardo,RIC,Daniel Ricciardo,red_bull,Red Bull,5,3,3,15,78,Finished,+3.745,4,1:15.756
+2017,6,Monaco Grand Prix,2017-05-28,monaco,bottas,BOT,Valtteri Bottas,mercedes,Mercedes,3,4,4,12,78,Finished,+5.517,9,1:16.439
+2017,6,Monaco Grand Prix,2017-05-28,monaco,max_verstappen,VER,Max Verstappen,red_bull,Red Bull,4,5,5,10,78,Finished,+6.199,8,1:16.329
+2017,6,Monaco Grand Prix,2017-05-28,monaco,sainz,SAI,Carlos Sainz,toro_rosso,Toro Rosso,6,6,6,8,78,Finished,+12.038,14,1:16.649
+2017,6,Monaco Grand Prix,2017-05-28,monaco,hamilton,HAM,Lewis Hamilton,mercedes,Mercedes,13,7,7,6,78,Finished,+15.801,5,1:15.825
+2017,6,Monaco Grand Prix,2017-05-28,monaco,grosjean,GRO,Romain Grosjean,haas,Haas F1 Team,8,8,8,4,78,Finished,+18.150,18,1:17.095
+2017,6,Monaco Grand Prix,2017-05-28,monaco,massa,MAS,Felipe Massa,williams,Williams,14,9,9,2,78,Finished,+19.445,12,1:16.543
+2017,6,Monaco Grand Prix,2017-05-28,monaco,kevin_magnussen,MAG,Kevin Magnussen,haas,Haas F1 Team,11,10,10,1,78,Finished,+21.443,7,1:16.313
+2017,6,Monaco Grand Prix,2017-05-28,monaco,jolyon_palmer,PAL,Jolyon Palmer,renault,Renault,16,11,11,0,78,Finished,+22.737,13,1:16.614
+2017,6,Monaco Grand Prix,2017-05-28,monaco,ocon,OCO,Esteban Ocon,force_india,Force India,15,12,12,0,78,Finished,+23.725,10,1:16.482
+2017,6,Monaco Grand Prix,2017-05-28,monaco,perez,PER,Sergio Pérez,force_india,Force India,7,13,13,0,78,Finished,+39.089,1,1:14.820
+2017,6,Monaco Grand Prix,2017-05-28,monaco,kvyat,KVY,Daniil Kvyat,toro_rosso,Toro Rosso,9,14,14,0,71,Collision damage,,11,1:16.539
+2017,6,Monaco Grand Prix,2017-05-28,monaco,stroll,STR,Lance Stroll,williams,Williams,17,15,15,0,71,Brakes,,6,1:16.075
+2017,6,Monaco Grand Prix,2017-05-28,monaco,vandoorne,VAN,Stoffel Vandoorne,mclaren,McLaren,12,16,R,0,66,Accident,,15,1:16.665
+2017,6,Monaco Grand Prix,2017-05-28,monaco,ericsson,ERI,Marcus Ericsson,sauber,Sauber,19,17,R,0,63,Accident,,16,1:16.829
+2017,6,Monaco Grand Prix,2017-05-28,monaco,button,BUT,Jenson Button,mclaren,McLaren,20,18,R,0,57,Collision damage,,17,1:16.912
+2017,6,Monaco Grand Prix,2017-05-28,monaco,wehrlein,WEH,Pascal Wehrlein,sauber,Sauber,18,19,R,0,57,Collision,,20,1:18.034
+2017,6,Monaco Grand Prix,2017-05-28,monaco,hulkenberg,HUL,Nico Hülkenberg,renault,Renault,10,20,R,0,15,Gearbox,,19,1:17.885
+2018,6,Monaco Grand Prix,2018-05-27,monaco,ricciardo,RIC,Daniel Ricciardo,red_bull,Red Bull,1,1,1,25,78,Finished,1:42:54.807,5,1:15.562
+2018,6,Monaco Grand Prix,2018-05-27,monaco,vettel,VET,Sebastian Vettel,ferrari,Ferrari,2,2,2,18,78,Finished,+7.336,7,1:16.065
+2018,6,Monaco Grand Prix,2018-05-27,monaco,hamilton,HAM,Lewis Hamilton,mercedes,Mercedes,3,3,3,15,78,Finished,+17.013,8,1:16.270
+2018,6,Monaco Grand Prix,2018-05-27,monaco,raikkonen,RAI,Kimi Räikkönen,ferrari,Ferrari,4,4,4,12,78,Finished,+18.127,10,1:16.392
+2018,6,Monaco Grand Prix,2018-05-27,monaco,bottas,BOT,Valtteri Bottas,mercedes,Mercedes,5,5,5,10,78,Finished,+18.822,9,1:16.312
+2018,6,Monaco Grand Prix,2018-05-27,monaco,ocon,OCO,Esteban Ocon,force_india,Force India,6,6,6,8,78,Finished,+23.667,14,1:17.027
+2018,6,Monaco Grand Prix,2018-05-27,monaco,gasly,GAS,Pierre Gasly,toro_rosso,Toro Rosso,10,7,7,6,78,Finished,+24.331,15,1:17.099
+2018,6,Monaco Grand Prix,2018-05-27,monaco,hulkenberg,HUL,Nico Hülkenberg,renault,Renault,11,8,8,4,78,Finished,+24.839,6,1:16.061
+2018,6,Monaco Grand Prix,2018-05-27,monaco,max_verstappen,VER,Max Verstappen,red_bull,Red Bull,20,9,9,2,78,Finished,+25.317,1,1:14.260
+2018,6,Monaco Grand Prix,2018-05-27,monaco,sainz,SAI,Carlos Sainz,renault,Renault,8,10,10,1,78,Finished,+1:09.013,18,1:17.491
+2018,6,Monaco Grand Prix,2018-05-27,monaco,ericsson,ERI,Marcus Ericsson,sauber,Sauber,16,11,11,0,78,Finished,+1:09.864,12,1:16.936
+2018,6,Monaco Grand Prix,2018-05-27,monaco,perez,PER,Sergio Pérez,force_india,Force India,9,12,12,0,78,Finished,+1:10.461,19,1:17.546
+2018,6,Monaco Grand Prix,2018-05-27,monaco,kevin_magnussen,MAG,Kevin Magnussen,haas,Haas F1 Team,19,13,13,0,78,Finished,+1:14.823,17,1:17.476
+2018,6,Monaco Grand Prix,2018-05-27,monaco,vandoorne,VAN,Stoffel Vandoorne,mclaren,McLaren,12,14,14,0,77,+1 Lap,,11,1:16.864
+2018,6,Monaco Grand Prix,2018-05-27,monaco,grosjean,GRO,Romain Grosjean,haas,Haas F1 Team,18,15,15,0,77,+1 Lap,,2,1:14.822
+2018,6,Monaco Grand Prix,2018-05-27,monaco,sirotkin,SIR,Sergey Sirotkin,williams,Williams,13,16,16,0,77,+1 Lap,,4,1:15.325
+2018,6,Monaco Grand Prix,2018-05-27,monaco,stroll,STR,Lance Stroll,williams,Williams,17,17,17,0,76,+2 Laps,,3,1:14.944
+2018,6,Monaco Grand Prix,2018-05-27,monaco,leclerc,LEC,Charles Leclerc,sauber,Sauber,14,18,R,0,70,Collision,,20,1:17.710
+2018,6,Monaco Grand Prix,2018-05-27,monaco,brendon_hartley,HAR,Brendon Hartley,toro_rosso,Toro Rosso,15,19,R,0,70,Collision,,16,1:17.172
+2018,6,Monaco Grand Prix,2018-05-27,monaco,alonso,ALO,Fernando Alonso,mclaren,McLaren,7,20,R,0,52,Gearbox,,13,1:17.018
+2019,6,Monaco Grand Prix,2019-05-26,monaco,hamilton,HAM,Lewis Hamilton,mercedes,Mercedes,1,1,1,25,78,Finished,1:43:28.437,6,1:16.167
+2019,6,Monaco Grand Prix,2019-05-26,monaco,vettel,VET,Sebastian Vettel,ferrari,Ferrari,4,2,2,18,78,Finished,+2.602,9,1:16.277
+2019,6,Monaco Grand Prix,2019-05-26,monaco,bottas,BOT,Valtteri Bottas,mercedes,Mercedes,2,3,3,15,78,Finished,+3.162,2,1:15.163
+2019,6,Monaco Grand Prix,2019-05-26,monaco,max_verstappen,VER,Max Verstappen,red_bull,Red Bull,3,4,4,12,78,Finished,+5.537,7,1:16.229
+2019,6,Monaco Grand Prix,2019-05-26,monaco,gasly,GAS,Pierre Gasly,red_bull,Red Bull,8,5,5,11,78,Finished,+9.946,1,1:14.279
+2019,6,Monaco Grand Prix,2019-05-26,monaco,sainz,SAI,Carlos Sainz,mclaren,McLaren,9,6,6,8,78,Finished,+53.454,5,1:15.891
+2019,6,Monaco Grand Prix,2019-05-26,monaco,kvyat,KVY,Daniil Kvyat,toro_rosso,Toro Rosso,7,7,7,6,78,Finished,+54.574,10,1:16.288
+2019,6,Monaco Grand Prix,2019-05-26,monaco,albon,ALB,Alexander Albon,toro_rosso,Toro Rosso,10,8,8,4,78,Finished,+55.200,3,1:15.607
+2019,6,Monaco Grand Prix,2019-05-26,monaco,ricciardo,RIC,Daniel Ricciardo,renault,Renault,6,9,9,2,78,Finished,+1:00.894,4,1:15.697
+2019,6,Monaco Grand Prix,2019-05-26,monaco,grosjean,GRO,Romain Grosjean,haas,Haas F1 Team,13,10,10,1,78,Finished,+1:01.034,16,1:16.746
+2019,6,Monaco Grand Prix,2019-05-26,monaco,norris,NOR,Lando Norris,mclaren,McLaren,12,11,11,0,78,Finished,+1:06.801,13,1:16.413
+2019,6,Monaco Grand Prix,2019-05-26,monaco,perez,PER,Sergio Pérez,racing_point,Racing Point,16,12,12,0,77,+1 Lap,,15,1:16.613
+2019,6,Monaco Grand Prix,2019-05-26,monaco,hulkenberg,HUL,Nico Hülkenberg,renault,Renault,11,13,13,0,77,+1 Lap,,8,1:16.276
+2019,6,Monaco Grand Prix,2019-05-26,monaco,kevin_magnussen,MAG,Kevin Magnussen,haas,Haas F1 Team,5,14,14,0,77,+1 Lap,,17,1:16.992
+2019,6,Monaco Grand Prix,2019-05-26,monaco,russell,RUS,George Russell,williams,Williams,19,15,15,0,77,+1 Lap,,18,1:17.038
+2019,6,Monaco Grand Prix,2019-05-26,monaco,stroll,STR,Lance Stroll,racing_point,Racing Point,17,16,16,0,77,+1 Lap,,12,1:16.379
+2019,6,Monaco Grand Prix,2019-05-26,monaco,raikkonen,RAI,Kimi Räikkönen,alfa,Alfa Romeo,14,17,17,0,77,+1 Lap,,14,1:16.436
+2019,6,Monaco Grand Prix,2019-05-26,monaco,kubica,KUB,Robert Kubica,williams,Williams,20,18,18,0,77,+1 Lap,,19,1:17.388
+2019,6,Monaco Grand Prix,2019-05-26,monaco,giovinazzi,GIO,Antonio Giovinazzi,alfa,Alfa Romeo,18,19,19,0,76,+2 Laps,,11,1:16.299
+2019,6,Monaco Grand Prix,2019-05-26,monaco,leclerc,LEC,Charles Leclerc,ferrari,Ferrari,15,20,R,0,16,Collision,,20,1:19.151
+2021,5,Monaco Grand Prix,2021-05-23,monaco,max_verstappen,VER,Max Verstappen,red_bull,Red Bull,2,1,1,25,78,Finished,1:38:56.820,6,1:14.649
+2021,5,Monaco Grand Prix,2021-05-23,monaco,sainz,SAI,Carlos Sainz,ferrari,Ferrari,4,2,2,18,78,Finished,+8.968,5,1:14.621
+2021,5,Monaco Grand Prix,2021-05-23,monaco,norris,NOR,Lando Norris,mclaren,McLaren,5,3,3,15,78,Finished,+19.427,7,1:14.670
+2021,5,Monaco Grand Prix,2021-05-23,monaco,perez,PER,Sergio Pérez,red_bull,Red Bull,9,4,4,12,78,Finished,+20.490,3,1:14.552
+2021,5,Monaco Grand Prix,2021-05-23,monaco,vettel,VET,Sebastian Vettel,aston_martin,Aston Martin,8,5,5,10,78,Finished,+52.591,11,1:15.316
+2021,5,Monaco Grand Prix,2021-05-23,monaco,gasly,GAS,Pierre Gasly,alphatauri,AlphaTauri,6,6,6,8,78,Finished,+53.896,14,1:15.412
+2021,5,Monaco Grand Prix,2021-05-23,monaco,hamilton,HAM,Lewis Hamilton,mercedes,Mercedes,7,7,7,7,78,Finished,+1:08.231,1,1:12.909
+2021,5,Monaco Grand Prix,2021-05-23,monaco,stroll,STR,Lance Stroll,aston_martin,Aston Martin,13,8,8,4,77,+1 Lap,,8,1:14.674
+2021,5,Monaco Grand Prix,2021-05-23,monaco,ocon,OCO,Esteban Ocon,alpine,Alpine F1 Team,11,9,9,2,77,+1 Lap,,12,1:15.316
+2021,5,Monaco Grand Prix,2021-05-23,monaco,giovinazzi,GIO,Antonio Giovinazzi,alfa,Alfa Romeo,10,10,10,1,77,+1 Lap,,13,1:15.331
+2021,5,Monaco Grand Prix,2021-05-23,monaco,raikkonen,RAI,Kimi Räikkönen,alfa,Alfa Romeo,14,11,11,0,77,+1 Lap,,9,1:14.971
+2021,5,Monaco Grand Prix,2021-05-23,monaco,ricciardo,RIC,Daniel Ricciardo,mclaren,McLaren,12,12,12,0,77,+1 Lap,,4,1:14.578
+2021,5,Monaco Grand Prix,2021-05-23,monaco,alonso,ALO,Fernando Alonso,alpine,Alpine F1 Team,17,13,13,0,77,+1 Lap,,10,1:15.026
+2021,5,Monaco Grand Prix,2021-05-23,monaco,russell,RUS,George Russell,williams,Williams,15,14,14,0,77,+1 Lap,,15,1:15.539
+2021,5,Monaco Grand Prix,2021-05-23,monaco,latifi,LAT,Nicholas Latifi,williams,Williams,18,15,15,0,77,+1 Lap,,16,1:15.573
+2021,5,Monaco Grand Prix,2021-05-23,monaco,tsunoda,TSU,Yuki Tsunoda,alphatauri,AlphaTauri,16,16,16,0,77,+1 Lap,,2,1:14.037
+2021,5,Monaco Grand Prix,2021-05-23,monaco,mazepin,MAZ,Nikita Mazepin,haas,Haas F1 Team,19,17,17,0,75,+3 Laps,,19,1:16.866
+2021,5,Monaco Grand Prix,2021-05-23,monaco,mick_schumacher,MSC,Mick Schumacher,haas,Haas F1 Team,20,18,18,0,75,+3 Laps,,18,1:16.425
+2021,5,Monaco Grand Prix,2021-05-23,monaco,bottas,BOT,Valtteri Bottas,mercedes,Mercedes,3,19,R,0,29,Wheel nut,,17,1:15.706
+2021,5,Monaco Grand Prix,2021-05-23,monaco,leclerc,LEC,Charles Leclerc,ferrari,Ferrari,1,20,W,0,0,Driveshaft,,,
+2022,7,Monaco Grand Prix,2022-05-29,monaco,perez,PER,Sergio Pérez,red_bull,Red Bull,3,1,1,25,64,Finished,1:56:30.265,4,1:16.028
+2022,7,Monaco Grand Prix,2022-05-29,monaco,sainz,SAI,Carlos Sainz,ferrari,Ferrari,2,2,2,18,64,Finished,+1.154,7,1:16.421
+2022,7,Monaco Grand Prix,2022-05-29,monaco,max_verstappen,VER,Max Verstappen,red_bull,Red Bull,4,3,3,15,64,Finished,+1.491,5,1:16.052
+2022,7,Monaco Grand Prix,2022-05-29,monaco,leclerc,LEC,Charles Leclerc,ferrari,Ferrari,1,4,4,12,64,Finished,+2.922,6,1:16.249
+2022,7,Monaco Grand Prix,2022-05-29,monaco,russell,RUS,George Russell,mercedes,Mercedes,6,5,5,10,64,Finished,+11.968,8,1:16.830
+2022,7,Monaco Grand Prix,2022-05-29,monaco,norris,NOR,Lando Norris,mclaren,McLaren,5,6,6,9,64,Finished,+12.231,1,1:14.693
+2022,7,Monaco Grand Prix,2022-05-29,monaco,alonso,ALO,Fernando Alonso,alpine,Alpine F1 Team,7,7,7,6,64,Finished,+46.358,3,1:15.882
+2022,7,Monaco Grand Prix,2022-05-29,monaco,hamilton,HAM,Lewis Hamilton,mercedes,Mercedes,8,8,8,4,64,Finished,+50.388,9,1:17.203
+2022,7,Monaco Grand Prix,2022-05-29,monaco,bottas,BOT,Valtteri Bottas,alfa,Alfa Romeo,12,9,9,2,64,Finished,+52.525,14,1:17.600
+2022,7,Monaco Grand Prix,2022-05-29,monaco,vettel,VET,Sebastian Vettel,aston_martin,Aston Martin,9,10,10,1,64,Finished,+53.536,12,1:17.558
+2022,7,Monaco Grand Prix,2022-05-29,monaco,gasly,GAS,Pierre Gasly,alphatauri,AlphaTauri,17,11,11,0,64,Finished,+54.289,10,1:17.344
+2022,7,Monaco Grand Prix,2022-05-29,monaco,ocon,OCO,Esteban Ocon,alpine,Alpine F1 Team,10,12,12,0,64,Finished,+55.644,13,1:17.571
+2022,7,Monaco Grand Prix,2022-05-29,monaco,ricciardo,RIC,Daniel Ricciardo,mclaren,McLaren,14,13,13,0,64,Finished,+57.635,11,1:17.532
+2022,7,Monaco Grand Prix,2022-05-29,monaco,stroll,STR,Lance Stroll,aston_martin,Aston Martin,18,14,14,0,64,Finished,+1:00.802,15,1:17.672
+2022,7,Monaco Grand Prix,2022-05-29,monaco,latifi,LAT,Nicholas Latifi,williams,Williams,19,15,15,0,63,+1 Lap,,18,1:18.579
+2022,7,Monaco Grand Prix,2022-05-29,monaco,zhou,ZHO,Guanyu Zhou,alfa,Alfa Romeo,20,16,16,0,63,+1 Lap,,17,1:18.200
+2022,7,Monaco Grand Prix,2022-05-29,monaco,tsunoda,TSU,Yuki Tsunoda,alphatauri,AlphaTauri,11,17,17,0,63,+1 Lap,,2,1:15.334
+2022,7,Monaco Grand Prix,2022-05-29,monaco,albon,ALB,Alexander Albon,williams,Williams,16,18,R,0,48,Mechanical,,16,1:18.023
+2022,7,Monaco Grand Prix,2022-05-29,monaco,mick_schumacher,MSC,Mick Schumacher,haas,Haas F1 Team,15,19,R,0,24,Accident,,19,1:24.778
+2022,7,Monaco Grand Prix,2022-05-29,monaco,kevin_magnussen,MAG,Kevin Magnussen,haas,Haas F1 Team,13,20,R,0,19,Water pressure,,20,1:33.754
+2023,6,Monaco Grand Prix,2023-05-28,monaco,max_verstappen,VER,Max Verstappen,red_bull,Red Bull,1,1,1,25,78,Finished,1:48:51.980,7,1:16.604
+2023,6,Monaco Grand Prix,2023-05-28,monaco,alonso,ALO,Fernando Alonso,aston_martin,Aston Martin,2,2,2,18,78,Finished,+27.921,9,1:16.674
+2023,6,Monaco Grand Prix,2023-05-28,monaco,ocon,OCO,Esteban Ocon,alpine,Alpine F1 Team,3,3,3,15,78,Finished,+36.990,6,1:16.528
+2023,6,Monaco Grand Prix,2023-05-28,monaco,hamilton,HAM,Lewis Hamilton,mercedes,Mercedes,5,4,4,13,78,Finished,+39.062,1,1:15.650
+2023,6,Monaco Grand Prix,2023-05-28,monaco,russell,RUS,George Russell,mercedes,Mercedes,8,5,5,10,78,Finished,+56.284,10,1:16.798
+2023,6,Monaco Grand Prix,2023-05-28,monaco,leclerc,LEC,Charles Leclerc,ferrari,Ferrari,6,6,6,8,78,Finished,+1:01.890,2,1:15.773
+2023,6,Monaco Grand Prix,2023-05-28,monaco,gasly,GAS,Pierre Gasly,alpine,Alpine F1 Team,7,7,7,6,78,Finished,+1:02.362,3,1:15.831
+2023,6,Monaco Grand Prix,2023-05-28,monaco,sainz,SAI,Carlos Sainz,ferrari,Ferrari,4,8,8,4,78,Finished,+1:03.391,5,1:16.449
+2023,6,Monaco Grand Prix,2023-05-28,monaco,norris,NOR,Lando Norris,mclaren,McLaren,10,9,9,2,77,Lapped,+4.061,19,1:17.844
+2023,6,Monaco Grand Prix,2023-05-28,monaco,piastri,PIA,Oscar Piastri,mclaren,McLaren,11,10,10,1,77,Lapped,+13.959,14,1:17.513
+2023,6,Monaco Grand Prix,2023-05-28,monaco,bottas,BOT,Valtteri Bottas,alfa,Alfa Romeo,15,11,11,0,77,Lapped,+28.963,18,1:17.824
+2023,6,Monaco Grand Prix,2023-05-28,monaco,de_vries,DEV,Nyck de Vries,alphatauri,AlphaTauri,12,12,12,0,77,Lapped,+57.317,15,1:17.561
+2023,6,Monaco Grand Prix,2023-05-28,monaco,zhou,ZHO,Guanyu Zhou,alfa,Alfa Romeo,19,13,13,0,77,Lapped,+1:11.852,11,1:16.926
+2023,6,Monaco Grand Prix,2023-05-28,monaco,albon,ALB,Alexander Albon,williams,Williams,13,14,14,0,77,Lapped,+1:19.210,8,1:16.672
+2023,6,Monaco Grand Prix,2023-05-28,monaco,tsunoda,TSU,Yuki Tsunoda,alphatauri,AlphaTauri,9,15,15,0,76,Lapped,+7.545,16,1:17.680
+2023,6,Monaco Grand Prix,2023-05-28,monaco,perez,PER,Sergio Pérez,red_bull,Red Bull,20,16,16,0,76,Lapped,+49.024,4,1:16.269
+2023,6,Monaco Grand Prix,2023-05-28,monaco,hulkenberg,HUL,Nico Hülkenberg,haas,Haas F1 Team,18,17,17,0,76,Lapped,+58.506,12,1:16.991
+2023,6,Monaco Grand Prix,2023-05-28,monaco,sargeant,SAR,Logan Sargeant,williams,Williams,16,18,18,0,76,Lapped,+1:17.983,13,1:17.302
+2023,6,Monaco Grand Prix,2023-05-28,monaco,kevin_magnussen,MAG,Kevin Magnussen,haas,Haas F1 Team,17,19,19,0,70,Retired,,20,1:18.351
+2023,6,Monaco Grand Prix,2023-05-28,monaco,stroll,STR,Lance Stroll,aston_martin,Aston Martin,14,20,R,0,53,Retired,,17,1:17.769
+2024,8,Monaco Grand Prix,2024-05-26,monaco,leclerc,LEC,Charles Leclerc,ferrari,Ferrari,1,1,1,25,78,Finished,2:23:15.554,6,1:15.162
+2024,8,Monaco Grand Prix,2024-05-26,monaco,piastri,PIA,Oscar Piastri,mclaren,McLaren,2,2,2,18,78,Finished,+7.152,11,1:16.281
+2024,8,Monaco Grand Prix,2024-05-26,monaco,sainz,SAI,Carlos Sainz,ferrari,Ferrari,3,3,3,15,78,Finished,+7.585,5,1:14.726
+2024,8,Monaco Grand Prix,2024-05-26,monaco,norris,NOR,Lando Norris,mclaren,McLaren,4,4,4,12,78,Finished,+8.650,10,1:15.742
+2024,8,Monaco Grand Prix,2024-05-26,monaco,russell,RUS,George Russell,mercedes,Mercedes,5,5,5,10,78,Finished,+13.309,7,1:15.228
+2024,8,Monaco Grand Prix,2024-05-26,monaco,max_verstappen,VER,Max Verstappen,red_bull,Red Bull,6,6,6,8,78,Finished,+13.853,2,1:14.569
+2024,8,Monaco Grand Prix,2024-05-26,monaco,hamilton,HAM,Lewis Hamilton,mercedes,Mercedes,7,7,7,7,78,Finished,+14.908,1,1:14.165
+2024,8,Monaco Grand Prix,2024-05-26,monaco,tsunoda,TSU,Yuki Tsunoda,rb,RB F1 Team,8,8,8,4,77,Lapped,+39.487,4,1:14.720
+2024,8,Monaco Grand Prix,2024-05-26,monaco,albon,ALB,Alexander Albon,williams,Williams,9,9,9,2,77,Lapped,+54.052,14,1:17.060
+2024,8,Monaco Grand Prix,2024-05-26,monaco,gasly,GAS,Pierre Gasly,alpine,Alpine F1 Team,10,10,10,1,77,Lapped,+1:00.241,9,1:15.625
+2024,8,Monaco Grand Prix,2024-05-26,monaco,alonso,ALO,Fernando Alonso,aston_martin,Aston Martin,14,11,11,0,76,Lapped,+3.854,16,1:17.939
+2024,8,Monaco Grand Prix,2024-05-26,monaco,ricciardo,RIC,Daniel Ricciardo,rb,RB F1 Team,12,12,12,0,76,Lapped,+4.264,15,1:17.172
+2024,8,Monaco Grand Prix,2024-05-26,monaco,bottas,BOT,Valtteri Bottas,sauber,Sauber,17,13,13,0,76,Lapped,+4.488,12,1:16.561
+2024,8,Monaco Grand Prix,2024-05-26,monaco,stroll,STR,Lance Stroll,aston_martin,Aston Martin,13,14,14,0,76,Lapped,+5.967,13,1:16.710
+2024,8,Monaco Grand Prix,2024-05-26,monaco,sargeant,SAR,Logan Sargeant,williams,Williams,15,15,15,0,76,Lapped,+9.026,8,1:15.525
+2024,8,Monaco Grand Prix,2024-05-26,monaco,zhou,ZHO,Guanyu Zhou,sauber,Sauber,18,16,16,0,76,Lapped,+55.260,3,1:14.718
+2024,8,Monaco Grand Prix,2024-05-26,monaco,ocon,OCO,Esteban Ocon,alpine,Alpine F1 Team,11,17,R,0,0,Retired,,,
+2024,8,Monaco Grand Prix,2024-05-26,monaco,perez,PER,Sergio Pérez,red_bull,Red Bull,16,18,R,0,0,Retired,,,
+2024,8,Monaco Grand Prix,2024-05-26,monaco,hulkenberg,HUL,Nico Hülkenberg,haas,Haas F1 Team,19,19,R,0,0,Retired,,,
+2024,8,Monaco Grand Prix,2024-05-26,monaco,kevin_magnussen,MAG,Kevin Magnussen,haas,Haas F1 Team,20,20,R,0,0,Retired,,,
